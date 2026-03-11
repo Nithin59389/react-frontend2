@@ -1,0 +1,98 @@
+.Login{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+    url("./background_banner.jpg") no-repeat center center/cover;
+    
+}
+.logo {
+    width: 150px;
+    top: 20px;
+    left: 30px;
+    position: absolute;
+}
+.login-from{
+    padding: 60px 50px;
+    border-radius: 8px;
+    width: 350px;
+    background-color: rgba(0,0,0,0.75);
+    color: #fff;
+
+}
+.login-from h1{
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+.login-from form{
+    display: flex;
+    flex-direction: column;
+}
+.login-from input{
+    margin-bottom: 15px;
+    padding: 12px;
+    border-radius: 4px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+.login-from button{
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.5s;
+    color: #fff;
+    background-color: #e50914;
+
+}
+.login-form button:hover{
+    background-color: #f6121d;
+}
+.from-help{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+     font-size: 13px;
+     margin-top: 10px;
+     color: #b3b3b3;
+}
+.Remember{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.Remember input{
+     width: 18px;
+     height: 18px;
+}
+.from-help p{
+    cursor: pointer;
+}
+.from-help p:hover{
+    text-decoration: underline;
+}
+.from-switch{
+    margin-top: 10px;
+    color: #757575;
+}
+.from-switch span{
+    margin-left: 6px;
+    font-weight: 500;
+    cursor: pointer;
+    color: #fff;
+}
+@media (max-width:500px){
+    .login-form{
+        width: 90%;
+        padding: 40px 25px;
+    }
+    .logo{
+        width: 100%;
+        left: 20px;
+    }
+}
